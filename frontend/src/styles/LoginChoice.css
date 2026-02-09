@@ -1,0 +1,125 @@
+/* ============================================
+   frontend/src/styles/LoginChoice.css
+   ============================================
+   Styles pour la page de choix de login */
+
+.login-choice-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 20px;
+}
+
+.choice-wrapper {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.choice-wrapper h1 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.choice-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.choice-btn {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.choice-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border-color: #667eea;
+}
+
+.student-btn:hover {
+  border-color: #667eea;
+  background: #f8f9ff;
+}
+
+.staff-btn:hover {
+  border-color: #764ba2;
+  background: #fdf8ff;
+}
+
+.choice-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.choice-btn h2 {
+  color: #333;
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+.choice-btn p {
+  color: #666;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.choice-hint {
+  display: block;
+  color: #999;
+  font-size: 12px;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+.help-section {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.help-section p {
+  color: #666;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.help-section strong {
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .choice-buttons {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .choice-wrapper {
+    padding: 20px;
+  }
+
+  .choice-wrapper h1 {
+    font-size: 22px;
+  }
+}
